@@ -1,0 +1,7 @@
+period,device,page_views,user_engagement_events,engagement_sec,session_starts,events_marked_engaged
+before,desktop,255456,219533,5475953,69328,619309
+after,desktop,223643,135707,3220459,62661,474003
+before,mobile,172534,148312,3650926,47385,417223
+after,mobile,150691,90537,2237970,42977,316503
+before,tablet,8880,7674,185886,2622,21086
+after,tablet,8569,5162,119234,2446,18177
