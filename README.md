@@ -9,7 +9,7 @@ It follows the order I'd use in an interview: questions first, then SQL with che
 - **Most of the drop isn't real.** Engagement time per session fell 34% from December to January. But on 28 Dec the site started sending about 30% fewer `user_engagement` events per page view, on desktop, mobile and tablet on the same day. That's the event GA4 uses to record engagement time. Page views per session, which don't depend on it, barely moved (-1%).
 - **The real drop is returning visitors and purchases.** Sessions from returning users fell 34% against December and the purchase rate fell 41%. Part of that is the end of holiday shopping, and this sample has no January 2020 to compare with.
 
-![Engagement time per page view against page views per session](charts/1_engagement_vs_page_views.png)
+![Engagement time per page view against page views per session](charts/EngagementVsPageViews.png)
 
 ## 1. Questions I'd ask before writing any SQL
 
@@ -55,11 +55,11 @@ Two engagement measures moved in opposite directions: time went down and the eng
 - From 1 to 27 Dec, there were 0.86 `user_engagement` events per page view. From 29 Dec to 26 Jan, there were 0.60. The switch happened during 28 Dec.
 - Each `user_engagement` event still carried about the same time (24.8s before, 24.1s after). What changed is how often the event fires.
 
-![user_engagement events per page view](charts/2_user_engagement_events_per_page_view.png)
+![user_engagement events per page view](charts/EngagementEventsPerPageView.png)
 
 The drop is the same on every device (`06_before_after_by_device.sql`). A change in how people use the site would hit devices differently.
 
-![The same drop on desktop, mobile and tablet](charts/3_drop_by_device.png)
+![The same drop on desktop, mobile and tablet](charts/DropByDevice.png)
 
 If `user_engagement` had kept firing at December's rate, January engagement time would be about 70s per session, against 75s in December. That's a small dip, not a 34% fall.
 
@@ -67,7 +67,7 @@ There's also a second, smaller change from 22 Jan: each `user_engagement` event 
 
 With the tracking problem set aside, these measures show what really changed:
 
-![January against December](charts/4_real_changes_jan_vs_dec.png)
+![January against December](charts/JanVsDec.png)
 
 ## 4. What I'd tell the product manager
 

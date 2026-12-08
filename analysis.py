@@ -120,7 +120,7 @@ for ax in (a1, a2):
 a1.text(BREAK + pd.Timedelta(days=1), a1.get_ylim()[1] * 0.92, "Tracking change", color=ACCENT)
 a2.xaxis.set_major_formatter(mdates.DateFormatter("%d %b"))
 fig.tight_layout()
-fig.savefig(OUT / "1_engagement_vs_page_views.png", dpi=160)
+fig.savefig(OUT / "EngagementVsPageViews.png", dpi=160)
 plt.close(fig)
 
 # Chart 2: what changed in tracking.
@@ -133,7 +133,7 @@ ax.set_title("From 28 Dec, about 30% fewer user_engagement events per page view"
 ax.grid(axis="y", color="#E5E9ED", lw=0.8)
 ax.xaxis.set_major_formatter(mdates.DateFormatter("%d %b"))
 fig.tight_layout()
-fig.savefig(OUT / "2_user_engagement_events_per_page_view.png", dpi=160)
+fig.savefig(OUT / "EngagementEventsPerPageView.png", dpi=160)
 plt.close(fig)
 
 # Chart 3: same drop on every device.
@@ -153,7 +153,7 @@ ax.set_ylabel("user_engagement events\nper page view")
 ax.set_title("Every device dropped by the same amount", loc="left", fontsize=12, color=INK)
 ax.legend(frameon=False, loc="upper right")
 fig.tight_layout()
-fig.savefig(OUT / "3_drop_by_device.png", dpi=160)
+fig.savefig(OUT / "DropByDevice.png", dpi=160)
 plt.close(fig)
 
 # Chart 4: what really changed, January against December (tracking-proof measures only).
@@ -173,6 +173,6 @@ ax.set_xlim(-0.6, 0.15)
 ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
 ax.set_title("January vs December, on measures the tracking change didn't touch", loc="left", fontsize=12, color=INK)
 fig.tight_layout()
-fig.savefig(OUT / "4_real_changes_jan_vs_dec.png", dpi=160)
+fig.savefig(OUT / "JanVsDec.png", dpi=160)
 plt.close(fig)
 print("\nCharts written to", OUT)
